@@ -1,0 +1,15 @@
+.burger,
+.switcher,
+.plus,
+.showreel,
+.dotgrid {
+  display: none !important;
+}
+.faq-body,
+.skill-body {
+  grid-template-rows: 1fr;
+}
+.faq-btn,
+.skill-btn {
+  cursor: default;
+}

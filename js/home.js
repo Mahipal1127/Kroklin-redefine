@@ -4,7 +4,7 @@
   const one = (s, el = document) => el.querySelector(s);
   const all = (s, el = document) => [...el.querySelectorAll(s)];
 
-  // Align the white wordmark with the black heading before lifting the curtain.
+  // Align the white wordmark with the hero heading before lifting the curtain.
   const intro = one('#intro');
   const landing = one('#landing');
   const word = one('.wordmark', landing);

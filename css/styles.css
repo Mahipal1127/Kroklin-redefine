@@ -138,7 +138,7 @@ blockquote {
   --line: rgba(255, 255, 255, 0.13);
 }
 
-/* Only the three branded areas use Ahsing. Keep the registered mark in Inter. */
+/* Keep the registered mark in Inter, outside the Ahsing wordmark. */
 .brand-name {
   display: inline-block;
   vertical-align: top;
@@ -150,7 +150,7 @@ blockquote {
   letter-spacing: 0;
   white-space: nowrap;
   color: transparent;
-  background: url('../assets/images/kroklin-ahsing.svg') center / 100% auto no-repeat;
+  background: var(--brand-art, url('../assets/images/kroklin-ahsing.svg')) center / 100% auto no-repeat;
 }
 .ahsing-ready .brand-name {
   background: none;
@@ -320,13 +320,13 @@ html:has(.menu.open) {
   }
 }
 
-/* The intro keeps its original type and shares the heading's line height. */
+/* Match the intro and hero so their letters align during the reveal. */
 .wordmark {
-  font-family: 'Inter', sans-serif;
+  font-family: 'Ahsing', sans-serif;
   font-size: min(13.65vw, 251px);
   line-height: 0.84;
-  font-weight: 810;
-  letter-spacing: -0.051em;
+  font-weight: 400;
+  letter-spacing: 0;
   width: max-content;
   white-space: nowrap;
   font-kerning: normal;
@@ -352,6 +352,7 @@ html.loading body {
   display: block;
 }
 #landing {
+  --brand-art: url('../assets/images/kroklin-ahsing.svg#intro');
   position: absolute;
   overflow: hidden;
   visibility: hidden;
@@ -374,6 +375,8 @@ html.loading body {
   margin-top: clamp(56px, calc(19svh - 36px), 210px);
 }
 h1.wordmark {
+  --brand-art: url('../assets/images/kroklin-ahsing.svg#hero');
+  color: var(--red);
   margin-left: 0.005em;
 }
 .hero-place {
@@ -1128,6 +1131,7 @@ a:hover .arrow.down {
 }
 .strip-track img {
   width: clamp(300px, 38vw, 560px);
+  min-width: calc(100vw / 3 - 20px);
   object-fit: cover;
   object-position: top;
   flex: none;

@@ -778,7 +778,7 @@ a:hover .arrow.down {
   border-radius: inherit;
   pointer-events: none;
 }
-.p-img img {
+.p-img > :first-child {
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -805,7 +805,7 @@ a:hover .arrow.down {
 .project:has(a:is(:hover, :focus-visible)) .project-link {
   color: var(--red);
 }
-.project:has(a:is(:hover, :focus-visible)) .p-img img {
+.project:has(a:is(:hover, :focus-visible)) .p-img > :first-child {
   transform: scale(1.026);
 }
 .project:has(a:is(:hover, :focus-visible)) .arrow {
@@ -1129,9 +1129,10 @@ a:hover .arrow.down {
   padding-inline: 10px;
   will-change: transform;
 }
-.strip-track img {
+.strip-track > * {
   width: clamp(300px, 38vw, 560px);
-  min-width: calc(100vw / 3 - 20px);
+  min-width: calc(100vw / 5 - 20px);
+  height: auto;
   object-fit: cover;
   object-position: top;
   flex: none;
@@ -1525,7 +1526,7 @@ section {
   gap: 0;
   animation: travel 46s linear infinite reverse;
 }
-.strip-track img {
+.strip-track > * {
   aspect-ratio: 1919/998;
   border-radius: 4px;
   margin-inline: 10px;

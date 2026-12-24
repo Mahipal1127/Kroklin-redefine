@@ -105,7 +105,7 @@
 
   // Reuse the project screenshots so the file only stores each image once.
   const strip = one('#stripTrack');
-  all('.p-img img').forEach((img) => strip.append(img.cloneNode()));
+  all('.p-img > :first-child').forEach((cover) => strip.append(cover.cloneNode(true)));
   [strip, one('#mqTrack')].forEach((track) =>
     [...track.children].forEach((el) => {
       const copy = el.cloneNode(true);

@@ -1,0 +1,12 @@
+/* Keep the artwork at its natural ratio on the project page. */
+.page-solar .solar-cover {
+  width: 100%;
+  height: auto;
+  border-radius: 5px;
+}
+
+/* Leave clearance for the sun logo in the wider gallery and showreel frames. */
+.p-img img.solar-cover,
+.strip-track img.solar-cover {
+  object-position: center 20%;
+}

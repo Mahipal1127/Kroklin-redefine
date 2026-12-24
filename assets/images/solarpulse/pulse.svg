@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 840" fill="none">
+  <defs>
+    <linearGradient id="light">
+      <stop stop-color="#ffbaa5" stop-opacity=".1"/>
+      <stop offset=".12" stop-color="#fff"/>
+      <stop offset=".5" stop-color="#ff958e"/>
+      <stop offset=".88" stop-color="#fff"/>
+      <stop offset="1" stop-color="#ffc1ac" stop-opacity=".12"/>
+    </linearGradient>
+    <path id="ribbon" d="M-160 180 C160 210 240 810 690 350 S1320 700 1760 190"/>
+    <g id="fan" stroke="url(#light)" stroke-width="1.3">
+      <use href="#ribbon"/>
+      <use href="#ribbon" transform="rotate(1 800 420)"/>
+      <use href="#ribbon" transform="rotate(2 800 420)"/>
+      <use href="#ribbon" transform="rotate(3 800 420)"/>
+      <use href="#ribbon" transform="rotate(4 800 420)"/>
+    </g>
+  </defs>
+  <g opacity=".48">
+    <use href="#fan" transform="rotate(-10 800 420)"/>
+    <use href="#fan" transform="rotate(-5 800 420)"/>
+    <use href="#fan"/>
+    <use href="#fan" transform="rotate(5 800 420)"/>
+    <use href="#fan" transform="rotate(10 800 420)"/>
+    <use href="#fan" transform="rotate(15 800 420)"/>
+    <use href="#fan" transform="rotate(20 800 420)"/>
+  </g>
+</svg>

@@ -6,7 +6,7 @@
     <meta name="color-scheme" content="light" />
     <meta
       name="description"
-      content="Discuss your website, custom software, automation or agency partnership with Kroklin by WhatsApp or email."
+      content="Send a project enquiry to Kroklin for custom software, websites, automation or an agency partnership."
     />
     <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg?v=ahsing" />
     <title>Contact — Kroklin®</title>
@@ -88,41 +88,66 @@
           <img src="assets/images/hero.webp" alt="" fetchpriority="high" />
         </div>
 
-        <form id="enquiry" aria-labelledby="form-title" hidden>
-          <h2 id="form-title">Start a project</h2>
+        <form id="enquiry" name="project-enquiry" method="POST" action="/" data-netlify="true"
+          netlify-honeypot="bot-field" aria-labelledby="form-title">
+          <p hidden><label>Leave this field empty <input name="bot-field" autocomplete="off" tabindex="-1" /></label></p>
+          <h2 id="form-title">Start a project<span class="red">.</span></h2>
           <div class="details">
-            <label for="client-name">Your name
+            <div>
+              <label for="client-name">Your name</label>
               <input id="client-name" name="name" autocomplete="name" placeholder="Full name" maxlength="80" required />
-            </label>
-            <label for="reply">Email or phone
-              <input id="reply" name="reply" type="text" placeholder="How can we reach you?" maxlength="120" required />
-            </label>
+            </div>
+            <div>
+              <label for="reply">Email or phone</label>
+              <input id="reply" name="reply" type="text" autocapitalize="none" spellcheck="false"
+                placeholder="How can we reach you?" maxlength="120" required />
+            </div>
           </div>
           <fieldset>
             <legend>What do you need?</legend>
             <div class="choices">
-              <label><input type="radio" name="service" value="web" required /><span>Website</span></label>
-              <label><input type="radio" name="service" value="software" /><span>Custom software</span></label>
-              <label><input type="radio" name="service" value="automation" /><span>AI &amp; automation</span></label>
-              <label><input type="radio" name="service" value="support" /><span>Care &amp; support</span></label>
-              <label><input type="radio" name="service" value="agency" /><span>White-label</span></label>
-              <label><input type="radio" name="service" value="other" /><span>Not sure yet</span></label>
+              <label>
+                <input type="radio" name="service" value="software" required />
+                <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16"/></svg>Custom software</span>
+              </label>
+              <label>
+                <input type="radio" name="service" value="web" />
+                <span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 9h20M6 6.5h.1M9 6.5h.1"/></svg>Website</span>
+              </label>
+              <label>
+                <input type="radio" name="service" value="automation" />
+                <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 4c1 6 3 8 9 9-6 1-8 3-9 9-1-6-3-8-8-9 5-1 7-3 8-9ZM19 2v6m-3-3h6"/></svg>AI &amp; automation</span>
+              </label>
+              <label>
+                <input type="radio" name="service" value="agency" />
+                <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 2 7l10 5 10-5-10-5ZM2 12l10 5 10-5M2 17l10 5 10-5"/></svg>White-label</span>
+              </label>
+              <label>
+                <input type="radio" name="service" value="support" />
+                <span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/><path d="m5 5 4 4m6 6 4 4M5 19l4-4m6-6 4-4"/></svg>Care &amp; support</span>
+              </label>
+              <label>
+                <input type="radio" name="service" value="other" />
+                <span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9 9a3 3 0 1 1 4.5 2.6Q12 12.5 12 14m0 3h.01"/></svg>Not sure yet</span>
+              </label>
             </div>
           </fieldset>
-          <label for="message">Project details
-            <textarea id="message" name="message" rows="3" maxlength="800" placeholder="What would you like to build or improve?" required></textarea>
-          </label>
-          <div class="send-actions">
-            <button type="submit" class="pill pill-ink" value="whatsapp">Continue on WhatsApp <svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M4 4h12v12" /></svg></button>
-            <button type="submit" class="text-action" value="email">Use email <svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M4 4h12v12" /></svg></button>
+          <div>
+            <div class="message-label">
+              <label for="message">Project details</label>
+              <span id="message-count" aria-hidden="true"></span>
+            </div>
+            <textarea id="message" name="message" rows="3" maxlength="800"
+              placeholder="What are you building, who is it for, and what should it do?" required></textarea>
           </div>
-          <p class="send-note">Review and send your message in WhatsApp or your email app.</p>
-          <div id="draft-help" hidden>
-            <p role="status"></p>
-            <button type="button" id="copy-draft">Copy message</button>
+          <div>
+            <button type="submit" class="pill pill-red">
+              <span>Submit</span>
+              <svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M4 4h12v12" /></svg>
+            </button>
+            <p id="enquiry-status" role="status" tabindex="-1"></p>
           </div>
         </form>
-        <noscript><p>Please email us or use the WhatsApp link to start a project.</p></noscript>
       </div>
     </main>
 

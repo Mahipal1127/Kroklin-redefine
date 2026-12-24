@@ -122,6 +122,22 @@
   };
 
   // Scroll effects and floating contact link
+  const logo = one('.home-nav .logo');
+  const heroName = one('#heroName');
+  let revealDistance;
+  let previousReveal;
+  function measureLogoReveal() {
+    // Finish as the large hero name passes behind the fixed navigation.
+    const end = heroName.getBoundingClientRect().bottom + scrollY - logo.closest('header').offsetHeight;
+    revealDistance = Math.max(120, Math.min(end, 320));
+  }
+  function updateLogo() {
+    const progress = Math.min(1, Math.max(0, scrollY / revealDistance));
+    const reveal = motion.matches ? Math.round(progress) : progress;
+    if (reveal === previousReveal) return;
+    logo.style.setProperty('--reveal', reveal);
+    previousReveal = reveal;
+  }
   const band = one('#heroBand'),
     chat = one('.wa-float');
   const projects = one('#projects');
@@ -141,6 +157,7 @@
     const box = band.getBoundingClientRect();
     const work = projects.getBoundingClientRect();
     const coversWork = work.top < innerHeight && work.bottom > innerHeight - 90;
+    updateLogo();
     chat.hidden = box.bottom > innerHeight * 0.46 || coversWork;
     if (motion.matches) return;
     if (box.bottom > 0) {
@@ -160,12 +177,17 @@
     pending = true;
   }
   addEventListener('scroll', schedule, { passive: true });
-  addEventListener('resize', schedule);
+  addEventListener('resize', () => {
+    measureLogoReveal();
+    schedule();
+  });
+  addEventListener('pageshow', schedule);
   motion.addEventListener('change', () => {
     finishIntro();
     words.forEach((word) => (word.style.opacity = 1));
     band.style.removeProperty('--shift');
     schedule();
   });
+  measureLogoReveal();
   update();
 })();

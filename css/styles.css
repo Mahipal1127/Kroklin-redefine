@@ -202,6 +202,32 @@ header {
 .home-nav .avail {
   white-space: nowrap;
 }
+/* Reserve the full logo width so the header links never move during the reveal. */
+.home-nav .logo {
+  --reveal: 0;
+  --remaining: calc(1 - var(--reveal));
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+}
+.nav-wordmark {
+  width: 4.111em;
+  height: 1em;
+  overflow: visible;
+  fill: currentColor;
+  transform-origin: left center;
+  transform: scale(calc(1 + var(--remaining) * var(--remaining) * var(--remaining)));
+}
+.nav-wordmark path + path,
+.home-nav .logo sup {
+  --lift: clamp(0, calc(1 + var(--step) * .25 - var(--reveal) * 2.75), 1);
+  opacity: calc(1 - var(--lift));
+  transform: translateY(calc(var(--lift) * var(--lift) * 48%));
+}
+.home-nav .logo sup {
+  position: relative;
+  bottom: .25em;
+}
 .agency-shortcut {
   display: inline-flex;
   align-items: center;

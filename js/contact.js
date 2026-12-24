@@ -7,6 +7,25 @@
   const service = new URLSearchParams(location.search).get('service');
   if (service) fields.service.value = service;
 
+  // A service preselected by a link is not an edit.
+  const initialService = fields.service.value;
+  function warnBeforeLeaving(event) {
+    event.preventDefault();
+    event.returnValue = true;
+  }
+  function updateWarning() {
+    const hasText = [fields.namedItem('name'), fields.reply, fields.message]
+      .some(field => field.value.trim() !== '');
+    if (hasText || fields.service.value !== initialService) {
+      window.addEventListener('beforeunload', warnBeforeLeaving);
+    } else {
+      window.removeEventListener('beforeunload', warnBeforeLeaving);
+    }
+  }
+  form.addEventListener('input', updateWarning);
+  form.addEventListener('change', updateWarning);
+  window.addEventListener('pageshow', updateWarning);
+
   const validate = (input) => {
     const value = input.value.trim();
     let error = '';
@@ -76,6 +95,7 @@
 
     // Only prepare the message. The visitor sends it from their chosen app.
     const byEmail = event.submitter?.value === 'email';
+    window.removeEventListener('beforeunload', warnBeforeLeaving);
     const destination = byEmail ? 'your email app' : 'WhatsApp';
     help.hidden = false;
     status.textContent = 'Finish sending in ' + destination + '. If it didn’t open, copy your message below.';

@@ -309,7 +309,7 @@ html:has(.menu.open) {
 }
 .menu a.big {
   font-family: 'Inter Tight', sans-serif;
-  font-size: clamp(2rem, min(10vw, 10svh), 6.8rem);
+  font-size: clamp(2rem, min(10vw, 8.5svh), 6.8rem);
   font-weight: 600;
   letter-spacing: -0.04em;
   line-height: 1.08;
@@ -323,6 +323,9 @@ html:has(.menu.open) {
 }
 .menu a.big:first-child {
   margin-top: auto;
+}
+.menu a.big[aria-current='page'] {
+  color: #ff5858;
 }
 .menu a.big small {
   font-size: 0.93rem;

@@ -27,6 +27,8 @@
     window.addEventListener('keydown', finishIntro);
     window.addEventListener('resize', handleResize);
     await document.fonts.ready;
+    // Measure the hero from the top even if the browser already restored a scroll offset.
+    if (root.classList.contains('home-reload')) window.scrollTo(0, 0);
     if (!intro.isConnected || scrollY > 0 || motion.matches) return finishIntro();
     const rect = one('#heroName').getBoundingClientRect();
     const dx = root.clientWidth / 2 - rect.left - rect.width / 2;
@@ -124,16 +126,14 @@
     chat = one('.wa-float');
   const projects = one('#projects');
   const statement = one('#statement');
-  const words = statement.textContent
-    .trim()
-    .split(/\s+/)
-    .map((text) => {
+  const words = [...statement.childNodes].flatMap((node) =>
+    node.textContent.trim().split(/\s+/).filter(Boolean).map((text) => {
       const span = document.createElement('span');
-      span.className = 'w';
+      span.className = node.classList?.contains('red') ? 'w hl' : 'w';
       span.textContent = text;
-      if (['30+', 'brands'].includes(text)) span.classList.add('hl');
       return span;
-    });
+    })
+  );
   statement.replaceChildren(...words.flatMap((w) => [w, ' ']));
   let pending = false;
   function update() {

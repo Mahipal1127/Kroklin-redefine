@@ -110,6 +110,26 @@
   .nav-right {
     gap: clamp(20px, 11vw, 68px);
   }
+  .home-nav .nav-right {
+    gap: clamp(8px, 3vw, 18px);
+  }
+  .home-nav .avail i {
+    margin-inline: 0 4px;
+    width: 6px;
+    height: 6px;
+  }
+  .home-nav .burger {
+    width: 40px;
+  }
+  .home-nav .burger span {
+    width: 30px;
+  }
+  .agency-shortcut {
+    gap: 4px;
+    min-height: 38px;
+    padding-inline: 7px 11px;
+    font-size: .75rem;
+  }
   .avail {
     font-size: 0.75rem;
   }
@@ -282,6 +302,41 @@
     right: 12px;
     bottom: calc(12px + env(safe-area-inset-bottom));
   }
+}
+@media (max-width: 409px) {
+  .home-nav {
+    margin-inline: 4vw;
+  }
+  .home-nav .logo {
+    font-size: 4.5vw;
+  }
+  .home-nav .nav-right {
+    gap: 2.4vw;
+  }
+  .home-nav .burger {
+    width: 9vw;
+  }
+  .home-nav .burger span {
+    width: 25px;
+  }
+  .agency-shortcut {
+    padding-inline: 4px 7px;
+  }
+}
+@media (max-width: 355px) {
+  .agency-shortcut img { display: none; }
+  .agency-shortcut {
+    background: var(--red);
+    color: white;
+    padding-inline: 8px;
+  }
+}
+@media (max-width: 319px) {
+  .home-nav { margin-inline: 7px; }
+  .agency-shortcut { padding-inline: 6px; }
+  .home-nav .avail, .agency-shortcut { font-size: .69rem; }
+  .home-nav .avail i { display: none; }
+  .home-nav .burger span { width: 21px; }
 }
 @media (max-width: 365px) {
   .nav-right {

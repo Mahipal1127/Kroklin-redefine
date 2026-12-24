@@ -9,36 +9,47 @@
       content="White-label web development, booking tools and automation delivered under your agency’s brand."
     />
     <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg?v=ahsing" />
-    <title>For agencies — Kroklin®</title>
+    <title>Kroklin® For Agencies | White-label development</title>
+    <script src="js/init.js"></script>
+    <link rel="preload" href="assets/images/agency-mark.webp" as="image" />
     <link rel="stylesheet" href="css/styles.css" />
     <link rel="stylesheet" href="css/responsive.css" />
-    <link rel="stylesheet" href="css/pages.css" />
-    <noscript>
-      <link rel="stylesheet" href="css/noscript.css" />
-    </noscript>
+    <link rel="stylesheet" href="css/agencies.css" />
+    <noscript><link rel="stylesheet" href="css/noscript.css" /></noscript>
   </head>
-  <body class="inner page-agencies">
+  <body class="page-agencies">
+    <div id="intro" aria-hidden="true">
+      <div class="opening-ink">
+        <div class="opening-lockup">
+          <div class="opening-brand">
+            <div class="opening-mask">
+              <div class="wordmark"><span class="brand-name">KROKLIN</span></div>
+            </div>
+            <div class="intro-tape">
+              <div class="tape-pull"><div class="tape-face"></div></div>
+              <div class="tape-fold"></div>
+            </div>
+          </div>
+          <div class="opening-mask"><div class="opening-caption">For Agencies</div></div>
+        </div>
+      </div>
+    </div>
     <a class="skip" href="#top">Skip to content</a>
-
     <header>
       <nav class="nav" aria-label="Main">
-        <a class="logo" href="index.html"><span class="brand-name">KROKLIN</span><sup>®</sup></a>
+        <a class="logo" href="index.html" aria-label="Kroklin home"><span class="brand-name">KROKLIN</span><sup>®</sup></a>
+        <a class="agency-title" href="agencies.html" aria-current="page">For Agencies</a>
+        <div class="local-links">
+          <a href="#work">What we build</a>
+          <a href="#process">How it works</a>
+          <a href="#faq">FAQs</a>
+        </div>
         <div class="nav-right">
-          <div class="avail">
-            <i></i>Available<span class="long"> for projects</span><br /><a
-              href="contact.html">
-              Start a project
-            </a>
-          </div>
-          <button
-            class="burger"
-            id="burger"
-            aria-controls="menu"
-            aria-label="Open menu"
-            aria-expanded="false"
-          >
-            <span></span>
-            <span></span>
+          <a class="pill pill-ink brief-link" href="contact.html?service=agency">Share a brief
+            <svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M4 4h12v12"/></svg>
+          </a>
+          <button class="burger" id="burger" aria-controls="menu" aria-label="Open menu" aria-expanded="false">
+            <span></span><span></span>
           </button>
         </div>
       </nav>
@@ -57,81 +68,211 @@
     </nav>
 
     <main id="top">
-      <div class="frame page-head">
-        <div class="page-trail">
-          <a href="index.html" class="back">
-            <svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M18 10H2M9 3l-7 7 7 7" /></svg>
-            Home
+      <section class="partner-hero wrap" aria-labelledby="hero-title">
+        <div class="hero-message">
+          <p class="kicker">White-label development</p>
+          <h1 id="hero-title"><span>Your brand.</span><span>Our code<span class="red">.</span></span></h1>
+          <p class="hero-description">We build websites, software and automations under your agency’s name. You set the price, manage the client and take the credit.</p>
+          <div class="agency-actions">
+            <a class="pill pill-red" href="contact.html?service=agency">Start a partnership
+              <svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M4 4h12v12"/></svg>
+            </a>
+            <a class="process-link" href="#process">How it works
+              <svg class="arrow down" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2v16m-7-7 7 7 7-7"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="brand-stage">
+          <div class="brand-object">
+            <div class="mark-shadow"></div>
+            <div class="mark-shape">
+              <img src="assets/images/agency-mark.webp" width="1280" height="1280" alt="" fetchpriority="high" decoding="async" />
+              <canvas class="mark-canvas" aria-hidden="true"></canvas>
+            </div>
+            <div class="label-slot">
+              <div class="sticky-label">
+                <div class="tape-face">
+                  <input id="agency-name" aria-label="Your agency name on the label" placeholder="YOUR AGENCY"
+                    maxlength="24" spellcheck="false" autocomplete="off" enterkeyhint="done" />
+                </div>
+              </div>
+            </div>
+          </div>
+          <button class="edit-label" hidden>
+            <svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 13 14 2l4 4L7 17l-5 1zM12 4l4 4"/></svg>
+            <span>Try your name</span>
+          </button>
+        </div>
+      </section>
+
+      <div class="promise-band">
+        <ul class="wrap">
+          <li>Your client relationships</li>
+          <li>Your pricing</li>
+          <li>Your final approval</li>
+        </ul>
+      </div>
+
+      <section class="wrap partner-section" id="work">
+        <div class="section-heading reveal">
+          <h2>What we build<span class="red">.</span></h2>
+          <p>Bring us a finished design or a rough brief. We’ll agree on which parts your team wants to keep and which parts we’ll build.</p>
+        </div>
+        <div class="work-split reveal">
+          <div class="work-list">
+            <article class="example">
+              <h3>
+                <button type="button" aria-controls="example-1" aria-expanded="true">
+                  <small>01</small>Websites &amp; bookings<span aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div id="example-1">
+                <p>Turn a landing page or a complete design into a responsive website with booking forms and WhatsApp enquiries.</p>
+                <a href="ds-tour-and-travels.html" class="sample-link">View DS Tour &amp; Travels
+                  <svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M2 10h16m-7-7 7 7-7 7"/></svg>
+                </a>
+                <a class="project-art" href="ds-tour-and-travels.html" aria-label="Explore DS Tour &amp; Travels">
+                  <img src="assets/images/agencies/ds-tour-640.webp"
+                    srcset="assets/images/agencies/ds-tour-640.webp 640w, assets/images/agencies/ds-tour-1280.webp 1280w"
+                    sizes="(max-width: 900px) 92vw, (max-width: 1816px) 47vw, 842px"
+                    alt="" width="640" height="360" loading="lazy" decoding="async" fetchpriority="low" />
+                </a>
+              </div>
+            </article>
+            <article class="example">
+              <h3>
+                <button type="button" aria-controls="example-2" aria-expanded="true">
+                  <small>02</small>Business software<span aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div id="example-2">
+                <p>Give your client a dashboard for daily operations, with separate views for teams, managers and owners.</p>
+                <a href="solar-pulse.html" class="sample-link">View Solar Pulse
+                  <svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M2 10h16m-7-7 7 7-7 7"/></svg>
+                </a>
+                <a class="project-art" href="solar-pulse.html" aria-label="Explore Solar Pulse">
+                  <img src="assets/images/agencies/solar-pulse-640.webp"
+                    srcset="assets/images/agencies/solar-pulse-640.webp 640w, assets/images/agencies/solar-pulse-1280.webp 1280w"
+                    sizes="(max-width: 900px) 92vw, (max-width: 1816px) 47vw, 842px"
+                    alt="" width="640" height="360" loading="lazy" decoding="async" fetchpriority="low" />
+                </a>
+              </div>
+            </article>
+            <article class="example">
+              <h3>
+                <button type="button" aria-controls="example-3" aria-expanded="true">
+                  <small>03</small>Workflow automation<span aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div id="example-3">
+                <p>Connect the steps that staff repeat by hand, from sending a café order to the kitchen to generating the final bill.</p>
+                <a href="waffle-times.html" class="sample-link">View Waffle Times POS
+                  <svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M2 10h16m-7-7 7 7-7 7"/></svg>
+                </a>
+                <a class="project-art" href="waffle-times.html" aria-label="Explore Waffle Times POS">
+                  <img src="assets/images/agencies/waffle-times-640.webp"
+                    srcset="assets/images/agencies/waffle-times-640.webp 640w, assets/images/agencies/waffle-times-1280.webp 1280w"
+                    sizes="(max-width: 900px) 92vw, (max-width: 1816px) 47vw, 842px"
+                    alt="" width="640" height="360" loading="lazy" decoding="async" fetchpriority="low" />
+                </a>
+              </div>
+            </article>
+            <article class="example">
+              <h3>
+                <button type="button" aria-controls="example-4" aria-expanded="true">
+                  <small>04</small>AI products<span aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div id="example-4">
+                <p>Build an AI feature around a specific task, such as turning a topic into a course with interactive whiteboard lessons.</p>
+                <a href="study-ai.html" class="sample-link">View Study AI
+                  <svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M2 10h16m-7-7 7 7-7 7"/></svg>
+                </a>
+                <a class="project-art" href="study-ai.html" aria-label="Explore Study AI">
+                  <img src="assets/images/agencies/study-ai-640.webp"
+                    srcset="assets/images/agencies/study-ai-640.webp 640w, assets/images/agencies/study-ai-1280.webp 1280w"
+                    sizes="(max-width: 900px) 92vw, (max-width: 1816px) 47vw, 842px"
+                    alt="" width="640" height="360" loading="lazy" decoding="async" fetchpriority="low" />
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="partner-section collaboration" id="process">
+        <div class="wrap">
+          <div class="section-heading reveal">
+            <h2>How it works<span>.</span></h2>
+            <p>Your team stays in front of the client. Our developers work directly with your team, from the first estimate to launch.</p>
+          </div>
+          <div class="process-table">
+            <div class="process-labels"><span>Stage</span><span data-agency>Your agency</span><span>Kroklin</span></div>
+            <article class="phase reveal">
+              <h3><span>01</span>Brief</h3>
+              <p><b data-agency>Your agency</b>Share the client’s goals, designs, deadline and any technical constraints.</p>
+              <p><b>Kroklin</b>Review the material, flag open questions and suggest a practical first milestone.</p>
+            </article>
+            <article class="phase reveal">
+              <h3><span>02</span>Scope</h3>
+              <p><b data-agency>Your agency</b>Choose what to include and set the price you’ll quote your client.</p>
+              <p><b>Kroklin</b>Confirm deliverables, our cost and the review dates with you before development starts.</p>
+            </article>
+            <article class="phase reveal">
+              <h3><span>03</span>Build</h3>
+              <p><b data-agency>Your agency</b>Review a working preview and bring your team’s feedback together.</p>
+              <p><b>Kroklin</b>Build the agreed features, test across screen sizes and make the changes you approve.</p>
+            </article>
+            <article class="phase reveal">
+              <h3><span>04</span>Handover</h3>
+              <p><b data-agency>Your agency</b>Give final approval and present the finished work under your brand.</p>
+              <p><b>Kroklin</b>Prepare the agreed files and access details, help you launch and plan ongoing support if needed.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="wrap partner-section questions" id="faq">
+        <div class="reveal">
+          <h2>Agency FAQs<span class="red">.</span></h2>
+          <p>Have a question about a specific brief?</p>
+          <a class="sample-link" href="mailto:kroklin.in@gmail.com">kroklin.in@gmail.com
+            <svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M4 4h12v12"/></svg>
           </a>
-          <span class="dots" aria-hidden="true"><i></i><i></i><i></i><i class="on"></i><i></i></span>
         </div>
-        <div class="page-title">
-          <h1>For agencies<span class="red">.</span></h1>
-          <p>White-label development for agencies that need an extra pair of hands.</p>
-        </div>
-      </div>
-
-      <!-- FOR AGENCIES -->
-      <section class="dark" id="agencies">
-        <div class="frame light">
-          <div class="agency-grid">
-            <div class="reveal">
-              <span class="label">White-label development</span>
-              <h2 class="agency-h">Your client.<br />Your brand.<br /><span>Our developers.</span></h2>
-              <p class="agency-p">
-                We handle development behind the scenes for agencies. You set the price, manage the client
-                relationship and deliver the finished work under your name.
-              </p>
-              <a
-                class="pill pill-red"
-                href="contact.html?service=agency">
-                Discuss a partnership
-                <svg class="arrow" viewBox="0 0 20 20" aria-hidden="true">
-                  <path d="M4 16 16 4M4 4h12v12" />
-                </svg>
-              </a>
-            </div>
-            <div class="agency-points reveal">
-              <div><b>01</b>Websites, booking systems &amp; automation under your brand</div>
-              <div><b>02</b>We never contact your client directly</div>
-              <div><b>03</b>You review everything before it ships</div>
-              <div><b>04</b>Start with one small trial project</div>
-            </div>
-          </div>
+        <div class="reveal">
+          <details open>
+            <summary>Will you contact our client?</summary>
+            <p>No. We send updates, questions and previews to your team. You handle all client conversations and present the work under your own name.</p>
+          </details>
+          <details>
+            <summary>Can we start with one small project?</summary>
+            <p>Yes. A single landing page, booking form or integration is a good way to try working together before committing to a larger build.</p>
+          </details>
+          <details>
+            <summary>How does pricing work?</summary>
+            <p>We quote your agency for the agreed scope. You decide what to charge your client. If the brief changes, we discuss the effect on cost and timing with you first.</p>
+          </details>
+          <details>
+            <summary>What should we include in a brief?</summary>
+            <p>Send the goal, required pages or features, design files or references, and your target date. Tell us which parts your own team will deliver.</p>
+          </details>
+          <details>
+            <summary>What happens after launch?</summary>
+            <p>We agree on the handover and any maintenance you need. If you want ongoing help, we can scope updates and improvements with your team.</p>
+          </details>
         </div>
       </section>
-
-      <section class="partnership">
-        <div class="frame">
-          <div class="skill-head reveal">
-            <h2>How it works</h2>
-            <div class="para"><p>Start with one project. <span>You stay in charge of every client conversation.</span></p></div>
+      <section class="trial">
+        <div class="wrap reveal">
+          <div><h2>Start with one brief.</h2>
+            <p>Send a scope, a design or just the feature your team needs help with.</p>
           </div>
-          <div class="stats process">
-            <div class="stat reveal">
-              <div class="num">01</div>
-              <div class="cap"><b>Share a brief</b>Send the design, scope and deadline. Tell us which parts your team wants us to handle.</div>
-            </div>
-            <div class="stat reveal">
-              <div class="num">02</div>
-              <div class="cap"><b>Agree on scope</b>We confirm the deliverables, costs and milestones with you. You set your own client price.</div>
-            </div>
-            <div class="stat reveal">
-              <div class="num">03</div>
-              <div class="cap"><b>Review the build</b>Your team tests a working preview and shares feedback before anything goes to the client.</div>
-            </div>
-            <div class="stat reveal">
-              <div class="num">04</div>
-              <div class="cap"><b>Launch and support</b>Once you approve the build, we help you launch and agree on any ongoing maintenance.</div>
-            </div>
-          </div>
+          <a class="pill pill-white" href="contact.html?service=agency">Share your brief
+            <svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M4 4h12v12"/></svg>
+          </a>
         </div>
       </section>
-
-      <div class="frame invite reveal">
-        <h2>Have a brief ready<span class="red">?</span></h2>
-        <a class="pill pill-ink" href="contact.html?service=agency">Share a brief <svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M4 4h12v12" /></svg></a>
-      </div>
     </main>
 
     <footer>
@@ -151,5 +292,7 @@
     </footer>
 
     <script src="js/main.js"></script>
+    <script src="js/agencies.js"></script>
+    <script defer src="js/agency-mark.js"></script>
   </body>
 </html>

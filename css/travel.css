@@ -1,0 +1,191 @@
+.page-travel .page-title h1 {
+  font-size: min(7.85vw, 9rem);
+}
+.travel-cover {
+  width: 100%;
+  height: auto;
+  border-radius: 5px;
+}
+.page-travel .screen-image::after {
+  left: clamp(6px, 1vw, 14px);
+  right: auto;
+}
+.page-travel .screen-tour {
+  grid-template-columns: 36% minmax(0, 1fr);
+}
+.page-travel .screens .screen-image {
+  padding: 0;
+  aspect-ratio: 1440 / 1000;
+  border: 1px solid var(--line);
+}
+.page-travel .screens img {
+  box-shadow: none;
+}
+.ride-story {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+}
+.ride-story .ai-copy {
+  padding-right: 14%;
+}
+.ride-example {
+  width: min(100%, 38rem);
+  margin-inline: auto;
+  padding: clamp(24px, 3vw, 50px);
+  border-radius: 6px;
+  background: var(--paper);
+  color: var(--ink);
+  --line: rgb(16 16 16 / 15%);
+}
+.ride-heading,
+.ride-route,
+.ride-option:not([hidden]),
+.ride-price,
+.fleet-rates div,
+.travel-links {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.ride-heading h3 {
+  font-size: clamp(1.25rem, 1.65vw, 2rem);
+  font-weight: 570;
+}
+.ride-heading span,
+.ride-note,
+.ride-message span {
+  font-size: .86rem;
+  color: var(--grey);
+}
+.ride-route {
+  margin-block: clamp(20px, 2.6vw, 40px);
+  font: 600 clamp(1.6rem, 2.6vw, 2.75rem)/1.1 'Inter Tight', sans-serif;
+  letter-spacing: -.045em;
+}
+.ride-route i {
+  position: relative;
+  flex: 1;
+  border-top: 1px dashed #949493;
+}
+.ride-route i::before,
+.ride-route i::after {
+  content: '';
+  position: absolute;
+  top: -5px;
+  left: 0;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--red);
+}
+.ride-route i::after {
+  left: auto;
+  right: 0;
+}
+.ride-option select {
+  max-width: 56%;
+  min-height: 44px;
+  padding: 6px 10px;
+  background: white;
+  border: 1px solid #999;
+  font: inherit;
+  color: inherit;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.ride-price {
+  padding-block: 15px;
+  margin-top: 14px;
+  border-top: 1px dashed var(--line);
+}
+.ride-price strong {
+  font-size: 1.25em;
+  font-weight: 580;
+}
+.ride-message {
+  background: #e8e8e5;
+  padding: clamp(16px, 1.5vw, 24px);
+  border-radius: 5px;
+}
+.ride-message p {
+  margin-top: 8px;
+  font-size: clamp(1rem, 1.25vw, 1.2rem);
+}
+.ride-note {
+  margin-top: 14px;
+}
+.travel-links {
+  margin-top: 28px;
+  justify-content: flex-start;
+  gap: 14px clamp(18px, 2.4vw, 44px);
+  flex-wrap: wrap;
+}
+.fleet-rates {
+  margin-bottom: 20px;
+}
+.fleet-rates div {
+  padding-block: 11px;
+  border-top: 1px dashed var(--line);
+}
+.fleet-rates dd {
+  font-variant-numeric: tabular-nums;
+}
+@media (max-width: 1050px) {
+  .page-travel .page-title h1 {
+    font-size: 7vw;
+  }
+  .ride-story .ai-copy {
+    padding-right: var(--gutter);
+  }
+  .page-travel .tour-intro h2 {
+    font-size: 4.9vw;
+  }
+}
+@media (max-width: 760px) {
+  .page-travel .page-title h1 {
+    font-size: 10.5vw;
+  }
+  .page-travel .screen-picker button {
+    font-size: clamp(.78rem, 3.4vw, 1rem);
+  }
+  .page-travel .screen-tour,
+  .ride-story {
+    grid-template-columns: 1fr;
+  }
+  .page-travel .tour-intro h2 {
+    font-size: clamp(2.25rem, 10vw, 4rem);
+  }
+  .ride-story {
+    gap: 32px;
+  }
+  .ride-story .ai-copy {
+    padding-right: var(--inset);
+  }
+  .ride-example {
+    padding: clamp(15px, 5vw, 24px);
+  }
+  .ride-option:not([hidden]) {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .ride-option select {
+    max-width: none;
+  }
+  .ride-route {
+    font-size: clamp(1.32rem, 6vw, 2rem);
+  }
+  .travel-links .pill {
+    padding-inline: 17px;
+    min-height: 46px;
+    font-size: .87rem;
+  }
+}
+@media (max-width: 360px) {
+  .page-travel .screen-picker:not(:empty) {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+}

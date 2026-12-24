@@ -195,6 +195,39 @@ header {
 .nav-right {
   gap: clamp(42px, 9.5vw, 184px);
 }
+.home-nav .nav-right {
+  gap: clamp(18px, 2.4vw, 42px);
+}
+.home-nav .logo,
+.home-nav .avail {
+  white-space: nowrap;
+}
+.agency-shortcut {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 6px 17px 6px 11px;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-size: clamp(.86rem, 1vw, 1rem);
+  font-weight: 600;
+  white-space: nowrap;
+  transition: background .25s, color .25s;
+}
+.agency-shortcut img {
+  width: 1.7em;
+  height: 1.7em;
+  transition: transform .45s var(--ease);
+}
+.agency-shortcut:is(:hover, :focus-visible) {
+  background: var(--ink);
+  color: white;
+}
+.agency-shortcut:is(:hover, :focus-visible) img {
+  transform: rotate(30deg);
+}
 .avail {
   font-size: clamp(0.82rem, 0.98vw, 1rem);
   font-weight: 550;
@@ -1131,7 +1164,7 @@ a:hover .arrow.down {
 }
 .strip-track > * {
   width: clamp(300px, 38vw, 560px);
-  min-width: calc(100vw / 5 - 20px);
+  min-width: calc(100vw / 4 - 20px);
   height: auto;
   object-fit: cover;
   object-position: top;
@@ -1361,7 +1394,7 @@ section {
   overflow: clip;
 }
 #projects {
-  padding-top: 24px;
+  padding-block: 24px 0;
 }
 #projects .frame:before {
   top: -24px;

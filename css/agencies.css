@@ -181,7 +181,7 @@ html.loading {
 }
 .partner-hero h1 {
   margin: clamp(23px,2.2vw,42px) 0 clamp(24px,2.5vw,48px) -.048em;
-  font-size: min(9.1vw,166px);
+  font-size: min(7.2vw,132px);
   font-weight: 620;
   letter-spacing: -.054em;
   word-spacing: .035em;
@@ -613,7 +613,7 @@ html.loading .project-art img { display: none; }
   .page-agencies .burger span { width: 30px; }
   .opening-lockup .wordmark { font-size: min(19.5vw, 40vh); font-size: min(19.5vw, 40svh); }
   .partner-hero { display: block; padding-block: 42px 24px; padding-top: clamp(34px,6svh,64px); }
-  .partner-hero h1 { font-size: min(17.35vw,108px); margin-block: 20px; }
+  .partner-hero h1 { font-size: min(14vw,108px); margin-block: 20px; }
   .kicker { font-size: .72rem; }
   .hero-description { max-width: 42ch; font-size: clamp(1rem, 3.8vw, 1.16rem); }
   .agency-actions { gap: 22px; margin-top: 22px; }
@@ -648,7 +648,7 @@ html.loading .project-art img { display: none; }
   .process-link { font-size: .8rem; gap: 4px; }
 }
 @media (max-width: 340px) {
-  .partner-hero h1 { font-size: 16.7vw; }
+  .partner-hero h1 { font-size: 13.6vw; }
   .agency-actions { gap: 10px; }
   .agency-actions .pill { padding-inline: 12px; gap: 6px; }
   .process-link svg { display: none; }
@@ -673,7 +673,7 @@ html.loading .project-art img { display: none; }
     padding-block: 18px 24px;
     min-height: 0;
   }
-  .partner-hero h1 { font-size: min(8.2vw, 14vh); margin-block: 12px; }
+  .partner-hero h1 { font-size: min(7vw, 13vh); margin-block: 12px; }
   .hero-description { font-size: .92rem; line-height: 1.35; }
   .agency-actions { gap: 10px; margin-top: 12px; }
   .agency-actions .pill { font-size: .82rem; min-height: 44px; padding: 10px 13px; gap: 6px; }

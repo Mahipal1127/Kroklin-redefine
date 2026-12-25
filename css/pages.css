@@ -216,19 +216,7 @@
   padding-bottom: clamp(58px, 7vw, 120px);
 }
 
-/* About and agency partnerships */
-.about-art img {
-  width: 100%;
-  height: clamp(255px, 32vw, 560px);
-  object-fit: cover;
-  object-position: center 70%;
-}
-.page-about #about {
-  padding-bottom: 0;
-}
-.page-about .stats {
-  margin-bottom: 1px;
-}
+/* Agency partnerships */
 .page-agencies .skill-head h2 {
   font-size: clamp(3rem, 7vw, 8rem);
 }

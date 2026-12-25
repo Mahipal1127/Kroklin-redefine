@@ -15,6 +15,7 @@
     <link rel="stylesheet" href="css/styles.css" />
     <link rel="stylesheet" href="css/responsive.css" />
     <link rel="stylesheet" href="css/solar-cover.css" />
+    <link rel="stylesheet" href="css/about.css" />
     <noscript>
       <link rel="stylesheet" href="css/noscript.css" />
     </noscript>
@@ -137,41 +138,41 @@
         <div class="frame">
           <div class="intro-grid">
             <div class="intro-statement">
-              <span class="label">Introduction</span>
+              <h2 class="profile-label">Introduction</h2>
               <p class="statement" id="statement">
                 At Kroklin®, we build <span class="red">custom software</span> for complex work.
                 We’ve connected 12 departments on one platform and built an AI tutor that teaches on a live whiteboard.
               </p>
             </div>
-            <div class="founder reveal">
+            <figure class="founder reveal">
               <blockquote>
-                “Show me the spreadsheet your team keeps open alongside your software.
-                <span>That’s usually where we find what’s missing.”</span>
+                I build software for the moment ‘Can we do this?’
+                <span>turns into ‘What else can we do?’</span>
               </blockquote>
-              <div class="founder-who">
+              <figcaption class="founder-who">
                 <span class="avatar" aria-hidden="true">M</span>
                 <div><b>Mahipal</b><span>Founder, Kroklin</span></div>
-              </div>
-            </div>
+              </figcaption>
+            </figure>
           </div>
           <div class="stats">
             <div class="stat reveal">
-              <span class="dots" aria-hidden="true"><i class="on"></i><i></i><i></i></span>
+              <span class="dots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></span>
               <div class="num">30+</div>
               <div class="cap">Brands worked with</div>
             </div>
             <div class="stat reveal">
-              <span class="dots" aria-hidden="true"><i></i><i class="on"></i><i></i></span>
+              <span class="dots" aria-hidden="true"><i></i><i class="on"></i><i></i><i></i></span>
               <div class="num">24/7</div>
               <div class="cap">Online bookings &amp; enquiries</div>
             </div>
             <div class="stat reveal">
-              <span class="dots" aria-hidden="true"><i></i><i></i><i class="on"></i></span>
+              <span class="dots" aria-hidden="true"><i></i><i></i><i class="on"></i><i></i></span>
               <div class="num">1 tap</div>
               <div class="cap">Direct access to developers</div>
             </div>
             <div class="stat reveal">
-              <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="dots" aria-hidden="true"><i></i><i></i><i></i><i class="on"></i></span>
               <div class="num">100%</div>
               <div class="cap">Mobile-first, always</div>
             </div>
@@ -446,78 +447,64 @@
         <button class="motion-toggle" aria-label="Pause showcase"></button>
       </div>
 
-      <!-- AMBITION / PROCESS -->
-      <section>
-        <div class="frame">
-          <div class="intro-grid">
-            <div class="intro-statement reveal">
-              <span class="label">About Kroklin</span>
-              <p class="statement">Based in India.<br />Working worldwide<span class="red">.</span></p>
-              <p class="ambition-p">
-                Since 2023, 30+ brands — hotels, restaurants, clinics, retailers, exporters and agencies —
-                have trusted Kroklin to build the systems behind their growth. From first sketch to launch and
-                beyond, you speak directly with the people building your product. No account managers. No
-                hand-offs.
-              </p>
-            </div>
-            <div class="founder reveal">
-              <span class="label">Industries we build for</span>
-              <p class="ind-list">
-                Hotels · Restaurants · Healthcare · Gyms · Real estate · Retail · Education · Travel ·
-                Manufacturing · E-commerce · Startups · Agencies
-              </p>
-            </div>
+      <section class="profile" aria-labelledby="profile-heading">
+        <div class="frame profile-layout">
+          <div class="profile-copy">
+            <span class="profile-label">About Kroklin</span>
+            <h2 id="profile-heading">Based in India.<br />Working <span class="red">worldwide.</span></h2>
+            <p>We’re a team of developers building custom software, websites and AI tools for businesses and agencies.
+              You work directly with the people writing the code, from the first conversation to the next release.</p>
+            <a class="pill pill-ink" href="about.html">
+              More about Kroklin
+              <svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M4 4h12v12" /></svg>
+            </a>
           </div>
-          <div class="stats process">
-            <div class="stat reveal">
-              <span class="dots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></span>
-              <div class="num">01</div>
-              <div class="cap">
-                <b>Understand</b>We start with a call about your business and the people you serve.
-              </div>
+          <div class="profile-map" role="group" aria-label="Serving teams worldwide from India">
+            <div class="world">
+              <img src="assets/images/india-globe.svg" width="640" height="520" alt="" loading="lazy" />
+              <canvas width="640" height="520" tabindex="0" hidden
+                aria-label="Routes from India. Drag or use the arrow keys to rotate the globe. Press Home to reset."></canvas>
             </div>
-            <div class="stat reveal">
-              <span class="dots" aria-hidden="true"><i></i><i class="on"></i><i></i><i></i></span>
-              <div class="num">02</div>
-              <div class="cap"><b>Design</b>We walk you through the layout and refine it together.</div>
-            </div>
-            <div class="stat reveal">
-              <span class="dots" aria-hidden="true"><i></i><i></i><i class="on"></i><i></i></span>
-              <div class="num">03</div>
-              <div class="cap">
-                <b>Build &amp; launch</b>We build the site, connect WhatsApp and test it on real phones.
-              </div>
-            </div>
-            <div class="stat reveal">
-              <span class="dots" aria-hidden="true"><i></i><i></i><i></i><i class="on"></i></span>
-              <div class="num">04</div>
-              <div class="cap">
-                <b>Support &amp; grow</b>We add payments, a CRM or automation as you need them.
-              </div>
-            </div>
+            <div class="map-clock">India <span data-india-time>UTC+5:30</span><span class="drag-hint">Drag to rotate</span></div>
           </div>
+        </div>
+      </section>
 
-          <div class="why reveal">
-            <span class="label">Why businesses choose Kroklin</span>
-            <div class="why-grid">
-              <div>
-                <b>Direct access</b>
-                <p>Discuss changes with the developer doing the work.</p>
-              </div>
-              <div>
-                <b>Flexible scope</b>
-                <p>We agree on features that fit your budget.</p>
-              </div>
-              <div>
-                <b>Room to grow</b>
-                <p>Start with a website and add booking tools later.</p>
-              </div>
-              <div>
-                <b>Long-term support</b>
-                <p>We maintain the site and update it as your needs change.</p>
-              </div>
+      <section class="workflow" aria-labelledby="workflow-heading">
+        <div class="frame">
+          <div class="workflow-layout">
+            <div class="workflow-intro reveal">
+              <span class="profile-label">Our process</span>
+              <h2 id="workflow-heading">How we work<span class="red">.</span></h2>
+              <p>We agree on what matters for the first release, what it will cost and what can wait.</p>
             </div>
+            <ol class="workflow-steps" role="list">
+              <li class="reveal">
+                <h3>Understand</h3>
+                <p>Walk us through a real task. We’ll trace where work slows down or gets repeated.</p>
+              </li>
+              <li class="reveal">
+                <h3>Design</h3>
+                <p>Your team tries the key screens and helps shape how the product works.</p>
+              </li>
+              <li class="reveal">
+                <h3>Build &amp; launch</h3>
+                <p>We connect your existing tools and test the full workflow on desktop and mobile.</p>
+              </li>
+              <li class="reveal">
+                <h3>Support</h3>
+                <p>After launch, we fix issues and add features as your team’s needs change.</p>
+              </li>
+            </ol>
           </div>
+          <details class="sectors">
+            <summary>Industries we work with</summary>
+            <ul role="list">
+              <li>Hotels</li><li>Restaurants</li><li>Healthcare</li><li>Fitness</li>
+              <li>Real estate</li><li>Retail</li><li>Education</li><li>Travel</li>
+              <li>Manufacturing</li><li>E-commerce</li><li>Startups</li><li>Agencies</li>
+            </ul>
+          </details>
         </div>
       </section>
 
@@ -527,7 +514,7 @@
           <div class="agency-grid">
             <div class="reveal">
               <a class="label" href="agencies.html">For agencies · White-label <span aria-hidden="true">↗</span></a>
-              <h2 class="agency-h">Your client.<br />Your brand.<br /><span>Our developers.</span></h2>
+              <h2 class="agency-h">Your<br />Development<br /><span>Backbone.</span></h2>
               <p class="agency-p">
                 We handle development behind the scenes for agencies. You set the price, manage the client
                 relationship and deliver the finished work under your name.
@@ -718,5 +705,6 @@
 
     <script src="js/home.js"></script>
     <script src="js/main.js"></script>
+    <script src="js/globe.js"></script>
   </body>
 </html>

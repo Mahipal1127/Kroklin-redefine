@@ -3,6 +3,23 @@
   const one = (s, el = document) => el.querySelector(s);
   const all = (s, el = document) => [...el.querySelectorAll(s)];
 
+  // The map keeps its UTC offset as a fallback when scripts are disabled.
+  const indiaTime = one('[data-india-time]');
+  if (indiaTime) {
+    const clock = new Intl.DateTimeFormat('en-GB', {
+      timeZone: 'Asia/Kolkata', hour: '2-digit', minute: '2-digit'
+    });
+    let tick;
+    function syncClock() {
+      clearTimeout(tick);
+      if (document.hidden) return;
+      indiaTime.textContent = clock.format(new Date()) + ' IST';
+      tick = setTimeout(syncClock, 60000 - Date.now() % 60000);
+    }
+    syncClock();
+    document.addEventListener('visibilitychange', syncClock);
+  }
+
   // Keep the matching vector wordmark when local fonts or metric overrides are unavailable.
   if ('FontFace' in window && 'ascentOverride' in FontFace.prototype) {
     document.fonts.load('400 1em Ahsing', 'KROKLIN').then(

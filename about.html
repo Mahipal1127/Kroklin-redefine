@@ -14,6 +14,7 @@
     <link rel="stylesheet" href="css/styles.css" />
     <link rel="stylesheet" href="css/responsive.css" />
     <link rel="stylesheet" href="css/pages.css" />
+    <link rel="stylesheet" href="css/about.css" />
     <noscript>
       <link rel="stylesheet" href="css/noscript.css" />
     </noscript>
@@ -67,131 +68,97 @@
           </a>
           <span class="dots" aria-hidden="true"><i></i><i></i><i class="on"></i><i></i><i></i></span>
         </div>
-        <div class="page-title">
-          <h1>About<span class="red">.</span></h1>
-          <p>Based in India. Working with businesses and agencies worldwide since 2023.</p>
-        </div>
       </div>
 
-      <div class="frame about-art">
-        <img src="assets/images/hero.webp" fetchpriority="high" alt="Flowing red sculptural artwork" />
-      </div>
-
-      <!-- INTRODUCTION -->
-      <section id="about">
-        <div class="frame">
-          <div class="intro-grid">
-            <div class="intro-statement">
-              <span class="label">Our work</span>
-              <p class="statement">We build the websites customers see and the software your team uses behind the scenes.</p>
-            </div>
-            <div class="founder reveal">
-              <blockquote>
-                “Most businesses don’t need a website.
-                <span>They need the phone to ring, the table to fill, the room to book. That’s what we build
-                  for.”</span>
-              </blockquote>
-              <div class="founder-who">
-                <span class="avatar" aria-hidden="true">M</span>
-                <div><b>Mahipal</b><span>Founder, Kroklin</span></div>
-              </div>
-            </div>
+      <section class="profile" aria-labelledby="profile-heading" id="about">
+        <div class="frame profile-layout">
+          <div class="profile-copy">
+            <span class="profile-label">About Kroklin</span>
+            <h1 id="profile-heading">Based in India.<br />Working <span class="red">worldwide.</span></h1>
+            <p>Since 2023, we’ve worked with 30+ brands to build software around the way their teams work.
+              Our projects range from a café’s point-of-sale system to an AI tutor that draws on a live whiteboard.</p>
+            <a class="pill pill-ink" href="projects.html">
+              Explore our projects
+              <svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M4 4h12v12" /></svg>
+            </a>
           </div>
-          <div class="stats">
-            <div class="stat reveal">
-              <span class="dots" aria-hidden="true"><i class="on"></i><i></i><i></i></span>
-              <div class="num">30+</div>
-              <div class="cap">Brands worked with</div>
+          <div class="profile-map" role="group" aria-label="Serving teams worldwide from India">
+            <div class="world">
+              <img src="assets/images/india-globe.svg" width="640" height="520" alt="" fetchpriority="high" />
+              <canvas width="640" height="520" tabindex="0" hidden
+                aria-label="Routes from India. Drag or use the arrow keys to rotate the globe. Press Home to reset."></canvas>
             </div>
-            <div class="stat reveal">
-              <span class="dots" aria-hidden="true"><i></i><i class="on"></i><i></i></span>
-              <div class="num">24/7</div>
-              <div class="cap">Online bookings &amp; enquiries</div>
-            </div>
-            <div class="stat reveal">
-              <span class="dots" aria-hidden="true"><i></i><i></i><i class="on"></i></span>
-              <div class="num">1 tap</div>
-              <div class="cap">Direct access to developers</div>
-            </div>
-            <div class="stat reveal">
-              <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
-              <div class="num">100%</div>
-              <div class="cap">Mobile-first, always</div>
-            </div>
+            <div class="map-clock">India <span data-india-time>UTC+5:30</span><span class="drag-hint">Drag to rotate</span></div>
           </div>
         </div>
       </section>
 
-      <!-- AMBITION / PROCESS -->
-      <section>
-        <div class="frame">
-          <div class="intro-grid">
-            <div class="intro-statement reveal">
-              <span class="label">Our process</span>
-              <p class="statement">From first call<br />to launch<span class="red">.</span></p>
-              <p class="ambition-p">
-                We start by walking through a real customer journey with you. Where do enquiries arrive?
-                Who confirms a booking? Those details shape what we design and what we build first.
-              </p>
-            </div>
-            <div class="founder reveal">
-              <span class="label">Industries we build for</span>
-              <p class="ind-list">
-                Hotels · Restaurants · Healthcare · Gyms · Real estate · Retail · Education · Travel ·
-                Manufacturing · E-commerce · Startups · Agencies
-              </p>
-            </div>
+      <section class="founder-profile" id="founder" aria-labelledby="founder-heading">
+        <div class="frame founder-layout">
+          <div class="founder-identity reveal">
+            <h2 id="founder-heading">Mahipal<span class="red">.</span></h2>
+            <p>Founder, Kroklin</p>
           </div>
-          <div class="stats process">
-            <div class="stat reveal">
-              <span class="dots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></span>
-              <div class="num">01</div>
-              <div class="cap">
-                <b>Understand</b>We start with a call about your business and the people you serve.
-              </div>
-            </div>
-            <div class="stat reveal">
-              <span class="dots" aria-hidden="true"><i></i><i class="on"></i><i></i><i></i></span>
-              <div class="num">02</div>
-              <div class="cap"><b>Design</b>We walk you through the layout and refine it together.</div>
-            </div>
-            <div class="stat reveal">
-              <span class="dots" aria-hidden="true"><i></i><i></i><i class="on"></i><i></i></span>
-              <div class="num">03</div>
-              <div class="cap">
-                <b>Build &amp; launch</b>We build the site, connect WhatsApp and test it on real phones.
-              </div>
-            </div>
-            <div class="stat reveal">
-              <span class="dots" aria-hidden="true"><i></i><i></i><i></i><i class="on"></i></span>
-              <div class="num">04</div>
-              <div class="cap">
-                <b>Support &amp; grow</b>We add payments, a CRM or automation as you need them.
-              </div>
-            </div>
-          </div>
+          <blockquote class="founder-quote reveal">
+            “I build software for the moment ‘Can we do this?’ turns into
+            <span class="red">‘What else can we do?’</span>”
+          </blockquote>
+        </div>
+      </section>
 
-          <div class="why reveal">
-            <span class="label">Why businesses choose Kroklin</span>
-            <div class="why-grid">
-              <div>
-                <b>Direct access</b>
-                <p>Discuss changes with the developer doing the work.</p>
-              </div>
-              <div>
-                <b>Flexible scope</b>
-                <p>We agree on features that fit your budget.</p>
-              </div>
-              <div>
-                <b>Room to grow</b>
-                <p>Start with a website and add booking tools later.</p>
-              </div>
-              <div>
-                <b>Long-term support</b>
-                <p>We maintain the site and update it as your needs change.</p>
-              </div>
+      <section class="origin" aria-labelledby="origin-heading">
+        <div class="frame">
+          <div class="origin-layout">
+            <div class="origin-copy reveal">
+              <span class="profile-label">Our work</span>
+              <h2 id="origin-heading">It starts with a question<span class="red">.</span></h2>
             </div>
+            <p class="origin-description reveal">How can 12 departments track the same solar project?
+              That question led to Solar Pulse. For Study AI, we asked what should happen when a student
+              interrupts a lesson to ask for help.</p>
           </div>
+          <div class="origin-links">
+            <a href="solar-pulse.html">Solar Pulse <svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M4 4h12v12" /></svg></a>
+            <a href="study-ai.html">Study AI <svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M4 4h12v12" /></svg></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="workflow" aria-labelledby="workflow-heading">
+        <div class="frame">
+          <div class="workflow-layout">
+            <div class="workflow-intro reveal">
+              <span class="profile-label">Our process</span>
+              <h2 id="workflow-heading">How we work<span class="red">.</span></h2>
+              <p>We agree on what matters for the first release, what it will cost and what can wait.</p>
+            </div>
+            <ol class="workflow-steps" role="list">
+              <li class="reveal">
+                <h3>Understand</h3>
+                <p>Walk us through a real task. We’ll trace where work slows down or gets repeated.</p>
+              </li>
+              <li class="reveal">
+                <h3>Design</h3>
+                <p>Your team tries the key screens and helps shape how the product works.</p>
+              </li>
+              <li class="reveal">
+                <h3>Build &amp; launch</h3>
+                <p>We connect your existing tools and test the full workflow on desktop and mobile.</p>
+              </li>
+              <li class="reveal">
+                <h3>Support</h3>
+                <p>After launch, we fix issues and add features as your team’s needs change.</p>
+              </li>
+            </ol>
+          </div>
+          <details class="sectors">
+            <summary>Industries we work with</summary>
+            <ul role="list">
+              <li>Hotels</li><li>Restaurants</li><li>Healthcare</li><li>Fitness</li>
+              <li>Real estate</li><li>Retail</li><li>Education</li><li>Travel</li>
+              <li>Manufacturing</li><li>E-commerce</li><li>Startups</li><li>Agencies</li>
+            </ul>
+          </details>
         </div>
       </section>
 
@@ -218,5 +185,6 @@
     </footer>
 
     <script src="js/main.js"></script>
+    <script src="js/globe.js"></script>
   </body>
 </html>

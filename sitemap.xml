@@ -86,6 +86,36 @@
     </image:image>
   </url>
   <url>
+    <loc>https://kroklin.com/aranya-residences</loc>
+    <image:image>
+      <image:loc>https://kroklin.com/assets/images/RealEstateDemo/aranya-cover.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kroklin.com/assets/images/RealEstateDemo/aranya-dollhouse.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kroklin.com/assets/images/RealEstateDemo/aranya-floor-select.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kroklin.com/assets/images/RealEstateDemo/aranya-floorplan.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kroklin.com/assets/images/RealEstateDemo/aranya-hero-day.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kroklin.com/assets/images/RealEstateDemo/aranya-price-emi.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kroklin.com/assets/images/RealEstateDemo/aranya-site-visit.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kroklin.com/assets/images/RealEstateDemo/aranya-walkthrough.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kroklin.com/assets/images/RealEstateDemo/dusk-retake.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://kroklin.com/agencies</loc>
   </url>
   <url>

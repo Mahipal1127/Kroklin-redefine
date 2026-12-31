@@ -30,16 +30,21 @@
     body.scrollTo(0, 0);
   }
   zoom.addEventListener('click', () => setZoom(!body.classList.contains('zoomed')));
-  document.querySelectorAll('.screen-image').forEach((link) => {
+  document.querySelectorAll('.screen-image, [data-viewer-title]').forEach((link) => {
     link.setAttribute('aria-haspopup', 'dialog');
     link.addEventListener('click', (event) => {
       if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
       event.preventDefault();
-      const image = link.querySelector('img').cloneNode();
+      const title = link.dataset.viewerTitle;
+      const image = title ? new Image() : link.querySelector('img').cloneNode();
+      if (title) {
+        image.alt = title;
+        image.src = link.href;
+      }
       image.loading = 'eager';
       body.replaceChildren(image);
       const caption = link.nextElementSibling;
-      viewer.querySelector('#viewer-title').textContent = (caption.querySelector('b') || caption).textContent;
+      viewer.querySelector('#viewer-title').textContent = title || (caption.querySelector('b') || caption).textContent;
       viewer.showModal();
       setZoom(false);
     });
